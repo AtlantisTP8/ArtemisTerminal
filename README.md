@@ -1,0 +1,1 @@
+⚠️ Architectural Note: This project is currently in the MVP (Minimum Viable Product) phase. To ensure rapid development and testing, the routes are consolidated in a single file. My next milestone is to refactor this into a modular Blueprints architecture."
